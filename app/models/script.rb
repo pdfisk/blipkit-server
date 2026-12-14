@@ -1,4 +1,4 @@
-# A FastBlips program: its source, the language it is written in, and its
+# A BlipKit program: its source, the language it is written in, and its
 # compiled code. Replaces BasicSource and PythonSource, which were one table
 # per language.
 #

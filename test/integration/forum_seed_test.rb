@@ -7,7 +7,7 @@ class ForumSeedTest < ActiveSupport::TestCase
 
   test "creates three groups and seven boards, in order" do
     seed
-    assert_equal %w[FastBlips Learning Community], Thredded::MessageboardGroup.order(:position).pluck(:name)
+    assert_equal %w[BlipKit Learning Community], Thredded::MessageboardGroup.order(:position).pluck(:name)
     assert_equal %w[announcements ideas bugs getting-started python widgets show-and-tell],
                  Thredded::Messageboard.order(:position).pluck(:slug)
     python = Thredded::Messageboard.find_by!(slug: "python")

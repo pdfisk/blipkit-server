@@ -3,7 +3,7 @@ require "test_helper"
 # The forum as JSON, for the IDE (ForumApiController, ForumModerationController).
 class ForumApiTest < ActionDispatch::IntegrationTest
   setup do
-    host! "api.fastblips.com"
+    host! "api.blipkit.dev"
     @group = Thredded::MessageboardGroup.create!(name: "Learning")
     @board = Thredded::Messageboard.create!(name: "Getting started", description: "First questions", group: @group)
     @news = Thredded::Messageboard.create!(name: "Announcements", locked: true)

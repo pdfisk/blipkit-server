@@ -112,7 +112,7 @@ class ProjectsAndViewportsTest < ActionDispatch::IntegrationTest
   end
 
   test "screens are readable by anyone and changeable only by their owner" do
-    content = { format: "fastblip-viewport", version: 1, widgets: [], windows: [] }
+    content = { format: "blipkit-viewport", version: 1, widgets: [], windows: [] }
     post "/viewports", params: { viewport: { name: "home", content: content } }, as: :json
     assert_response :unauthorized
 

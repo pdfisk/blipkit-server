@@ -1,5 +1,5 @@
 # The forum as JSON, for the IDE's Forum window (javascript/src/ui/windows/
-# forum-window.js). Everything a member does on forum.fastblips.com can be done
+# forum-window.js). Everything a member does on forum.blipkit.dev can be done
 # here: read boards and topics, search, post topics and replies, edit and
 # delete them, follow topics. Moderation is ForumModerationController.
 #

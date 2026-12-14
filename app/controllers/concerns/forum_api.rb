@@ -4,7 +4,7 @@
 #
 # These answer on the API host with bearer tokens, like the rest of the API.
 # They work on Thredded's own records with Thredded's own policies, so a post
-# made from the IDE is the same as one made on forum.fastblips.com:
+# made from the IDE is the same as one made on forum.blipkit.dev:
 # pre-emptive moderation, locked boards and topics, and who may edit what all
 # apply the same way.
 module ForumApi

@@ -1,4 +1,4 @@
-# Saved FastBlip screens: a program's Viewport as JSON (Viewport save / load
+# Saved BlipKit screens: a program's Viewport as JSON (Viewport save / load
 # in the crumb client). One record per name.
 class CreateViewport < ActiveRecord::Migration[8.0]
   def change

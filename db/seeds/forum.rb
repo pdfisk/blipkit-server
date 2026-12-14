@@ -8,12 +8,12 @@
 
 forum_boards = [
   {
-    group: "FastBlips",
+    group: "BlipKit",
     boards: [
       { slug: "announcements", name: "Announcements", locked: true,
-        description: "News about FastBlips: new features, changes and events. Only moderators start topics here; anyone can reply." },
+        description: "News about BlipKit: new features, changes and events. Only moderators start topics here; anyone can reply." },
       { slug: "ideas", name: "Ideas and feature requests",
-        description: "Something FastBlips should do? Suggest it here, or add your support to someone else's idea." },
+        description: "Something BlipKit should do? Suggest it here, or add your support to someone else's idea." },
       { slug: "bugs", name: "Bugs",
         description: "Something not working? Say what you did, what you expected and what happened. A link to your BLIP helps." },
     ],
@@ -22,9 +22,9 @@ forum_boards = [
     group: "Learning",
     boards: [
       { slug: "getting-started", name: "Getting started",
-        description: "New to FastBlips or to programming? Ask anything here: no question is too small." },
+        description: "New to BlipKit or to programming? Ask anything here: no question is too small." },
       { slug: "python", name: "BlipPy (Python)",
-        description: "Writing Python in FastBlips: the language, errors and how to do things." },
+        description: "Writing Python in BlipKit: the language, errors and how to do things." },
       { slug: "widgets", name: "Widgets and the Designer",
         description: "Building screens: widgets, layouts and the visual Designer." },
     ],

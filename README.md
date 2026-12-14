@@ -59,9 +59,9 @@ already taken. `GET /users/:name` answers the registered user (`id`, `name`; the
 matches whatever its case) or 404, which is how a client checks whether a name is taken.
 See **Sign-in and permissions** below.
 
-`viewport` holds saved FastBlip screens: the JSON a program's Viewport writes
+`viewport` holds saved BlipKit screens: the JSON a program's Viewport writes
 (`vp.save("name")` / `vp.load("name")`). `content` must be a JSON object with
-`"format": "fastblip-viewport"`; it is sent and returned as an object, not a
+`"format": "blipkit-viewport"`; it is sent and returned as an object, not a
 string.
 
 ## Sign-in and permissions
@@ -191,7 +191,7 @@ git push heroku main              # Procfile release phase runs db:migrate
 
 Heroku sets `DATABASE_URL` and `SECRET_KEY_BASE` automatically. Set `ADMIN_USERS` (see
 Sign-in and permissions) to the names allowed to change the shared space. Optional config vars:
-`CORS_ORIGINS` (comma-separated; replaces the default list in `config/initializers/cors.rb`, which includes `app://fastblips` for the desktop app), `RAILS_MAX_THREADS`, `WEB_CONCURRENCY`, `RAILS_LOG_LEVEL`.
+`CORS_ORIGINS` (comma-separated; replaces the default list in `config/initializers/cors.rb`, which includes `app://blipkit` for the desktop app), `RAILS_MAX_THREADS`, `WEB_CONCURRENCY`, `RAILS_LOG_LEVEL`.
 
 Migrations use `if_not_exists`, so they're safe on a database where the tables already exist.
 
@@ -212,7 +212,7 @@ curl -X POST http://localhost:3000/scripts -H "Content-Type: application/json" \
   -d '{"script":{"name":"hello","language":"basic","content":"Print \"Hello\""}}'
 curl http://localhost:3000/viewports?name=main
 curl -X POST http://localhost:3000/viewports -H "Content-Type: application/json" \
-  -d '{"viewport":{"name":"main","content":{"format":"fastblip-viewport","version":1,"widgets":[],"windows":[]}}}'
+  -d '{"viewport":{"name":"main","content":{"format":"blipkit-viewport","version":1,"widgets":[],"windows":[]}}}'
 ```
 
 ## Secrets

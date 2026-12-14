@@ -9,7 +9,7 @@ class ForumTest < ActionDispatch::IntegrationTest
   end
 
   test "there are no forum web pages, on any host" do
-    %w[api.fastblips.com forum.fastblips.com forum.localhost].each do |host|
+    %w[api.blipkit.dev forum.blipkit.dev forum.localhost].each do |host|
       host! host
       get "/#{@board.slug}"
       assert_response :not_found, host
@@ -19,7 +19,7 @@ class ForumTest < ActionDispatch::IntegrationTest
   end
 
   test "the API answers JSON with no cookie" do
-    host! "api.fastblips.com"
+    host! "api.blipkit.dev"
     get "/forum"
     assert_response :success
     assert_equal "application/json", response.media_type
